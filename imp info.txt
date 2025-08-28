@@ -1,0 +1,2 @@
+app_private_ip = "10.0.2.216"
+bastion_ip = "18.209.94.18"
